@@ -39,15 +39,19 @@ data = [{
 
 my_layout = {
     'title': 'Các dự án Python được yêu thích nhất trên GitHub',
-    'titlefont': {'size': 28},
+    
     'xaxis': {
-        'title': 'Kho chứa (Repository)',
-        'titlefont': {'size': 24},
+        'title': {
+            'text': 'Kho chứa (Repository)',
+            'font': {'size': 24}
+        },
         'tickfont': {'size': 14},
     },
     'yaxis': {
-        'title': 'Số sao (Stars)',
-        'titlefont': {'size': 24},
+        'title': {
+            'text': 'Số sao (Stars)',
+            'font': {'size': 24}
+        },
         'tickfont': {'size': 14},
     },
 }
